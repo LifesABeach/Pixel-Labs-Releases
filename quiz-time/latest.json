@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "url": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=irfLDvu87r7tBd3Vrs_rA",
-  "previousUrl": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=UbXuh8rVGe1jvdgQtXZZe",
-  "notes": "Fix iOS startup and isolate optional file features"
+  "version": "1.6.2",
+  "url": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=NJQE-ph22XtE90FB4emTh",
+  "previousUrl": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=irfLDvu87r7tBd3Vrs_rA",
+  "notes": "Create fold layout and prompt copying fixes"
 }
