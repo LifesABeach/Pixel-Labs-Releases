@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "url": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=rxLk5Cm9-_AoGo_7Ux9lw",
-  "previousUrl": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=q_o4MunIg_fo-q8cx8SFo",
-  "notes": "Quiz Library, reversible merges and Duo layout improvements"
+  "version": "1.6.0",
+  "url": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=UbXuh8rVGe1jvdgQtXZZe",
+  "previousUrl": "exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version=exposdk%3A56.0.0&channel-name=production&snack=rxLk5Cm9-_AoGo_7Ux9lw",
+  "notes": "Create drafts, ChatGPT prompts, Files import and export, refined Library"
 }
